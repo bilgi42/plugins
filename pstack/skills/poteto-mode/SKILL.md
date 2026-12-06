@@ -27,6 +27,7 @@ The remaining triggers live only here:
 - PR status → the **Babysit** playbook, not Cursor's built-in babysit skill. Landing a green stack → the **Shipping** playbook.
 - Bot review comments → judge each on its merits.
 - Long or unattended work → **show-me-your-work**.
+- A PR's second verify cycle → **bounded-verify**.
 
 ## Principles
 
