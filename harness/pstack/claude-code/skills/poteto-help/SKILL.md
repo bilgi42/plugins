@@ -71,6 +71,9 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Check that the agent understood their goal and the problem before it starts | [`/in-your-own-words`](../in-your-own-words/SKILL.md) |
 | Get a prompt rewritten deeper, not bigger, before sending it: what a top professional would add, their raw material and methods, and an outside check. It returns the prompt and doesn't do the task | [`/sharpen`](../sharpen/SKILL.md) |
 | Learn the expert words for what they're building, including words borrowed from neighboring fields, with every cited source checked, and get their description rewritten with them | [`/reframe`](../reframe/SKILL.md) |
+| Write down the principles this project decides by, and test that agents decide the same way with them | [`/design-principles`](../design-principles/SKILL.md) |
+| Define how success is measured for the project and each subsystem, or measure it again | [`/project-goals`](../project-goals/SKILL.md) |
+| Find out whether a new ask or idea is worth doing, checked against those principles and goals with a real test | [`/empirical-research`](../empirical-research/SKILL.md) |
 | Know how code works now, or where new code should live | [`/how`](../how/SKILL.md) |
 | Know why code is shaped this way, or where a number came from | [`/why`](../why/SKILL.md) |
 | Understand a change or subsystem, explained plainly | [`/teach`](../teach/SKILL.md) |
@@ -108,6 +111,8 @@ If a skill directory next to this one is missing from the table, read its frontm
 
 Close calls:
 
+- `/design-principles` holds this project's judgment calls. The `principle-*` skills hold engineering rules for any project. `/correct` turns a repeated mistake into a check.
+- `/empirical-research` decides whether to do something. `/architect` and `/figure-it-out` start once the answer is yes.
 - `/how` explains what the code does. `/why` explains the reasons. `/teach` runs one or both and explains the result plainly.
 - `/arena` gives every worker the same brief and merges the best parts. `/swarm` splits work into slices or a race and returns one report.
 - `/interrogate` reviews the diff. `/blast-radius` looks for breakage outside the diff and proves the one fact that makes the change safe.
