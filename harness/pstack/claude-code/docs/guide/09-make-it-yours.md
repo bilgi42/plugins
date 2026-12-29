@@ -1,6 +1,6 @@
 # Make it yours
 
-poteto-mode is one person's style. The playbooks, routing, and model roles underneath it work just as well with yours. This page covers generating a personal mode, capturing lessons from a session, fixing the repo so agents stop repeating mistakes, pruning agent-facing prose, authoring a focused skill, and testing a skill change before you trust it.
+poteto-mode is one person's style. The playbooks, routing, and model roles underneath it work just as well with yours. This page covers generating a personal mode, handing over decisions, capturing lessons from a session, fixing the repo so agents stop repeating mistakes, pruning agent-facing prose, authoring a focused skill, and testing a skill change before you trust it.
 
 Start smaller than you think. You don't need many skills on day one, or even this whole plugin. Prompt plainly, watch where agents fail, and add a skill or a check when the same failure shows up twice.
 
@@ -19,6 +19,26 @@ Run it again whenever your habits drift:
 ```
 
 Update mode mines only the history since the skill last changed. It keeps rules you haven't contradicted, revises the ones with new evidence, and adds sections only for new patterns.
+
+## Hand over decisions with principles, goals, and research
+
+Three skills write down what an agent needs before it can decide for you. Run them in this order on a new project:
+
+```text
+/design-principles draft them from our docs and past decisions. i'll accept or drop each one.
+```
+
+```text
+/project-goals for the whole project and the sync engine. measure where we are today.
+```
+
+```text
+/empirical-research should we move the sync engine to CRDTs?
+```
+
+[`/design-principles`](../../skills/design-principles/SKILL.md) records which side wins when two good options conflict. [`/project-goals`](../../skills/project-goals/SKILL.md) records how you know the project and each subsystem are succeeding. [`/empirical-research`](../../skills/empirical-research/SKILL.md) checks a new idea against both and tests it.
+
+Expect to answer questions at first, because only you can accept a principle or a goal. Once you have a few, ask `/design-principles` to test them. It replays past decisions with the answers hidden and shows which kinds agents get right, so you know which ones to hand over.
 
 ## Capture a session's lessons with `/reflect`
 

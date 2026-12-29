@@ -28,6 +28,9 @@ The remaining triggers live only here:
 - Bot review comments → judge each on its merits.
 - Long or unattended work → **show-me-your-work**.
 - A PR's second verify cycle → **bounded-verify**.
+- A design decision, when the project has a principles file → read it first, and use it per **design-principles**.
+- Choosing or judging work, when the project has a goals file → name the goal, and report its measure per **project-goals**.
+- "Should we do X", or an idea nobody has tried here → **empirical-research**, before any build.
 
 ## Principles
 
